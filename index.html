@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Weekly</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Weekly">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#F4F7FB" id="themeColor">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%239CC1E8'/%3E%3Cstop offset='1' stop-color='%23B3A8E0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Cpath d='M18 33l9 9 19-20' fill='none' stroke='white' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+  :root, :root[data-theme="light"] {
+    --bg: #F4F7FB;
+    --glow1: rgba(186, 212, 240, .60);
+    --glow2: rgba(214, 205, 242, .55);
+    --surface: #FFFFFF;
+    --surface-2: #F2F6FB;
+    --line: #E3E9F2;
+    --ring: #D3DCE9;
+    --ink: #2E3A51;
+    --ink-soft: #66748C;
+    --ink-faint: #A2ADBF;
+    --today: #EDF3FB;
+    --check: #FFFFFF;
+    --shadow: 0 1px 2px rgba(46,58,81,.04), 0 8px 24px rgba(46,58,81,.06);
+    --h1: #7FA9D8; /* ice blue      */
+    --h2: #6FB4BC; /* glacier teal  */
+    --h3: #9A90D6; /* lavender      */
+    --h4: #7DB596; /* winter sage   */
+    --h5: #DD97A8; /* frost rose    */
+    --h6: #BC93C9; /* mauve         */
+    --h7: #8191D6; /* periwinkle    */
+    --h8: #CDAE80; /* champagne     */
+    color-scheme: light;
+  }
+  :root[data-theme="dark"] {
+    --bg: #121826;
+    --glow1: rgba(70, 102, 152, .28);
+    --glow2: rgba(108, 90, 162, .22);
+    --surface: #1A2232;
+    --surface-2: #212A3C;
+    --line: #2A3449;
+    --ring: #36425C;
+    --ink: #DCE4F0;
+    --ink-soft: #98A4B9;
+    --ink-faint: #5E6A81;
+    --today: #212C41;
+    --check: #F3F6FB;
+    --shadow: 0 1px 2px rgba(0,0,0,.2), 0 8px 24px rgba(0,0,0,.25);
+    --h1: #5F88B6;
+    --h2: #4E979E;
+    --h3: #7A71B4;
+    --h4: #5E9678;
+    --h5: #B57585;
+    --h6: #9876A6;
+    --h7: #6575B5;
+    --h8: #A48A5F;
+    color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    min-height: 100vh;
+    min-height: 100dvh;
+    -webkit-tap-highlight-color: transparent;
+    transition: background-color .3s ease, color .3s ease;
+  }
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: -1;
+    background:
+      radial-gradient(40rem 24rem at -5% -8%, var(--glow1), transparent 65%),
+      radial-gradient(36rem 24rem at 105% -4%, var(--glow2), transparent 65%);
+  }
+  button { font: inherit; color: inherit; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+  .wrap {
+    max-width: 780px;
+    margin: 0 auto;
+    padding:
+      calc(env(safe-area-inset-top) + 22px)
+      calc(env(safe-area-inset-right) + 16px)
+      calc(env(safe-area-inset-bottom) + 28px)
+      calc(env(safe-area-inset-left) + 16px);
+  }
+
+  /* Header */
+  .top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 16px; }
+  .eyebrow { font-size: .74rem; letter-spacing: .09em; text-transform: uppercase; color: var(--ink-soft); font-weight: 600; }
+  h1 { font-size: clamp(1.45rem, 5.4vw, 2rem); font-weight: 700; letter-spacing: -.01em; margin: 6px 0 4px; line-height: 1.2; display: flex; align-items: center; gap: .4em; }
+  .title-icon {
+    width: 1.15em; height: 1.15em; flex-shrink: 0; border-radius: .3em;
+    display: grid; place-items: center;
+    background: linear-gradient(160deg, var(--h1), var(--h3));
+    box-shadow: 0 2px 8px rgba(127, 169, 216, .35);
+  }
+  :root[data-theme="dark"] .title-icon { box-shadow: 0 2px 8px rgba(0, 0, 0, .3); }
+  .title-icon svg { width: 72%; height: 72%; fill: none; stroke: var(--check); stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; }
+  .today { color: var(--ink-soft); font-size: .95rem; }
+  .nav { display: flex; align-items: center; gap: 8px; margin-top: 12px; }
+
+  .icon-btn {
+    width: 42px; height: 42px; border-radius: 50%;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    display: grid; place-items: center;
+    cursor: pointer; flex-shrink: 0;
+    box-shadow: var(--shadow);
+    transition: transform .15s ease, background-color .3s ease, border-color .3s ease;
+  }
+  .icon-btn.sm { width: 34px; height: 34px; box-shadow: none; }
+  .icon-btn:active { transform: scale(.92); }
+  .icon-btn:disabled { opacity: .35; cursor: default; }
+  .icon-btn svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .icon-btn.sm svg { width: 16px; height: 16px; stroke-width: 2.4; }
+  .theme-btn .sun { display: none; }
+  :root[data-theme="dark"] .theme-btn .sun { display: block; }
+  :root[data-theme="dark"] .theme-btn .moon { display: none; }
+
+  .pill-btn {
+    border: 1px solid var(--line); background: var(--surface);
+    border-radius: 99px; padding: 6px 13px; font-size: .82rem; font-weight: 600;
+    color: var(--ink-soft); cursor: pointer;
+  }
+  .pill-btn[hidden] { display: none; }
+
+  /* Cards */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 16px 18px;
+    box-shadow: var(--shadow);
+    margin-bottom: 14px;
+    transition: background-color .3s ease, border-color .3s ease;
+  }
+
+  /* Stats */
+  .stats-line { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 8px; }
+  .pct { font-size: 1.7rem; font-weight: 700; letter-spacing: -.01em; }
+  .stats-text { font-weight: 600; }
+  .stats-detail { color: var(--ink-soft); font-size: .85rem; width: 100%; }
+  .bar { height: 8px; border-radius: 99px; background: var(--surface-2); overflow: hidden; margin-top: 12px; }
+  .bar span {
+    display: block; height: 100%; width: 0; border-radius: inherit;
+    background: linear-gradient(90deg, var(--h1), var(--h3) 55%, var(--h5));
+    transition: width .5s ease;
+  }
+
+  /* Habit table */
+  .grid-card { padding: 8px 8px 6px; }
+  table { width: 100%; border-collapse: separate; border-spacing: 0; table-layout: fixed; }
+  col.col-label { width: 36%; }
+  th.day { font-weight: 600; font-size: .7rem; letter-spacing: .03em; color: var(--ink-soft); padding: 8px 0 8px; text-align: center; }
+  th.day .num { display: block; font-size: .98rem; color: var(--ink); margin-top: 2px; letter-spacing: 0; }
+  td { padding: 7px 0; text-align: center; border-top: 1px solid var(--line); vertical-align: middle; }
+  .is-today { background: var(--today); }
+  thead th.is-today { border-radius: 14px 14px 0 0; }
+  thead th.is-today, thead th.is-today .num { color: var(--ink); }
+  tfoot td.is-today { border-radius: 0 0 14px 14px; }
+
+  td.label, th.label { text-align: left; padding: 9px 6px 9px 8px; }
+  .label-inner { display: block; }
+  .hname { font-weight: 600; font-size: .9rem; display: flex; align-items: center; gap: 7px; line-height: 1.25; }
+  .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--c); flex-shrink: 0; }
+  .meta { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; margin-top: 4px; padding-left: 16px; }
+  .streak { display: inline-flex; align-items: center; gap: 3px; font-size: .74rem; font-weight: 600; color: var(--ink-soft); white-space: nowrap; }
+  .streak svg { width: 12px; height: 12px; fill: var(--c); }
+  .streak.zero { color: var(--ink-faint); font-weight: 500; }
+  .streak.zero svg { fill: var(--ink-faint); opacity: .6; }
+  .badge {
+    font-size: .7rem; font-weight: 700; padding: 1px 7px; border-radius: 99px;
+    background: var(--surface-2); color: var(--ink-soft); white-space: nowrap;
+  }
+  .badge.met { background: var(--c); color: var(--check); }
+
+  .cell {
+    width: 34px; height: 34px; border-radius: 50%;
+    border: 2px solid var(--ring); background: transparent;
+    display: inline-grid; place-items: center; cursor: pointer;
+    transition: background-color .2s ease, border-color .2s ease, transform .15s ease;
+  }
+  .cell svg {
+    width: 17px; height: 17px; fill: none; stroke: var(--check);
+    stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round;
+    opacity: 0; transform: scale(.5);
+    transition: opacity .15s ease, transform .25s cubic-bezier(.3,1.6,.5,1);
+  }
+  .cell[aria-pressed="true"] { background: var(--c); border-color: var(--c); }
+  .cell[aria-pressed="true"] svg { opacity: 1; transform: scale(1); }
+  .cell:disabled { opacity: .4; cursor: default; border-style: dashed; }
+  .cell:active:not(:disabled) { transform: scale(.88); }
+  .cell:focus-visible, .icon-btn:focus-visible, .pill-btn:focus-visible, .link-btn:focus-visible { outline: 2px solid var(--h1); outline-offset: 2px; }
+  @media (hover: hover) { .cell:hover:not(:disabled):not([aria-pressed="true"]) { border-color: var(--c); } }
+
+  tfoot td { font-size: .72rem; color: var(--ink-faint); font-weight: 600; padding: 8px 0 9px; }
+  tfoot td.label { font-size: .74rem; color: var(--ink-soft); padding-left: 24px; }
+  tfoot td.full { color: var(--ink); }
+
+  /* Notes */
+  .notes-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 10px; }
+  h2 { font-size: 1rem; font-weight: 700; }
+  .save-state { font-size: .76rem; color: var(--ink-faint); transition: opacity .3s ease; }
+  textarea {
+    width: 100%; min-height: 130px; resize: vertical;
+    border: 1px solid var(--line); border-radius: 14px;
+    background: var(--surface-2); color: var(--ink);
+    padding: 12px 14px; font: inherit; font-size: 16px; line-height: 1.5;
+    transition: background-color .3s ease, border-color .3s ease;
+  }
+  textarea:focus { outline: none; border-color: var(--h1); }
+  textarea::placeholder { color: var(--ink-faint); opacity: .75; font-style: italic; }
+
+  /* Footer + warning */
+  .foot { display: flex; justify-content: center; align-items: center; gap: 14px; margin-top: 8px; font-size: .8rem; color: var(--ink-faint); }
+  .link-btn { background: none; border: none; color: var(--ink-soft); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; font-size: .8rem; }
+  .warn { display: none; background: var(--surface); border: 1px dashed var(--h5); color: var(--ink-soft); border-radius: 14px; padding: 10px 14px; font-size: .84rem; margin-bottom: 14px; }
+  .warn.show { display: block; }
+
+  /* Dialogs */
+  dialog {
+    border: none; border-radius: 20px; padding: 20px;
+    width: min(92vw, 460px); margin: auto;
+    background: var(--surface); color: var(--ink);
+    box-shadow: 0 20px 60px rgba(0,0,0,.25);
+  }
+  dialog::backdrop { background: rgba(18, 24, 38, .45); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); }
+  dialog p { color: var(--ink-soft); font-size: .88rem; line-height: 1.45; margin: 6px 0 12px; }
+  dialog textarea { min-height: 110px; font-size: 13px; font-family: ui-monospace, Menlo, monospace; }
+  .dlg-actions { display: flex; justify-content: flex-end; align-items: center; gap: 10px; margin-top: 12px; }
+  .dlg-msg { margin-right: auto; font-size: .8rem; color: var(--ink-soft); }
+  .btn {
+    border: none; border-radius: 99px; padding: 9px 16px; font-weight: 700; font-size: .88rem; cursor: pointer;
+    background: var(--h1); color: var(--check);
+  }
+  .btn.ghost { background: var(--surface-2); color: var(--ink-soft); }
+
+  @media (max-width: 420px) {
+    .wrap { padding-left: calc(env(safe-area-inset-left) + 12px); padding-right: calc(env(safe-area-inset-right) + 12px); }
+    .grid-card { padding: 6px 4px 4px; }
+    col.col-label { width: 35%; }
+    .cell { width: 30px; height: 30px; }
+    .cell svg { width: 15px; height: 15px; }
+    .hname { font-size: .83rem; gap: 6px; }
+    .dot { width: 8px; height: 8px; }
+    .meta { padding-left: 14px; }
+    td.label, th.label { padding-left: 6px; padding-right: 4px; }
+    tfoot td.label { padding-left: 20px; }
+  }
+  @media (min-width: 640px) {
+    .card { padding: 18px 22px; }
+    .grid-card { padding: 10px 12px 8px; }
+    col.col-label { width: 40%; }
+    .label-inner { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding-right: 10px; }
+    .meta { margin-top: 0; padding-left: 0; flex-wrap: nowrap; }
+    .cell { width: 38px; height: 38px; }
+    .hname { font-size: .95rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="top">
+    <div>
+      <p class="eyebrow" id="eyebrow">Week</p>
+      <h1><span class="title-icon" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M18 33l9 9 19-20"/></svg></span><span id="weekTitle">This week</span></h1>
+      <p class="today" id="todayLine"></p>
+      <div class="nav">
+        <button class="icon-btn sm" id="prevWeek" aria-label="Previous week"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="icon-btn sm" id="nextWeek" aria-label="Next week"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+        <button class="pill-btn" id="thisWeek" hidden>Back to this week</button>
+      </div>
+    </div>
+    <button class="icon-btn theme-btn" id="themeBtn" aria-label="Switch to dark theme">
+      <svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/></svg>
+    </button>
+  </header>
+
+  <div class="warn" id="warn">This browser isn't letting the page save, so your ticks will disappear when you close it. This usually happens in a preview window or private browsing, and is fine once the page is opened normally.</div>
+
+  <section class="card" aria-live="polite">
+    <div class="stats-line">
+      <span class="pct" id="pct">0%</span>
+      <span class="stats-text" id="statsText">of this week's habits done</span>
+      <span class="stats-detail" id="statsDetail"></span>
+    </div>
+    <div class="bar" aria-hidden="true"><span id="barFill"></span></div>
+  </section>
+
+  <section class="card grid-card">
+    <table id="grid" aria-label="Habit tracker for the week"></table>
+  </section>
+
+  <section class="card">
+    <div class="notes-head">
+      <h2><label for="notes">Notes</label></h2>
+      <span class="save-state" id="saveState"></span>
+    </div>
+    <textarea id="notes" placeholder="Strong week at the gym. Remember to restock creatine."></textarea>
+  </section>
+
+  <footer class="foot">
+    <button class="link-btn" id="backupBtn">Back up</button>
+    <span aria-hidden="true">·</span>
+    <button class="link-btn" id="restoreBtn">Restore</button>
+  </footer>
+</main>
+
+<dialog id="backupDlg">
+  <h2>Back up your tracker</h2>
+  <p>This code holds all your ticks and notes. Copy it and keep it somewhere safe, like Notes. You can paste it into Restore on any device.</p>
+  <textarea id="backupText" readonly></textarea>
+  <div class="dlg-actions">
+    <span class="dlg-msg" id="backupMsg"></span>
+    <form method="dialog"><button class="btn ghost">Close</button></form>
+    <button class="btn" id="copyBtn">Copy</button>
+  </div>
+</dialog>
+
+<dialog id="restoreDlg">
+  <h2>Restore from a backup</h2>
+  <p>Paste a backup code below. This replaces all the ticks and notes on this device.</p>
+  <textarea id="restoreText" placeholder="Paste your backup code here"></textarea>
+  <div class="dlg-actions">
+    <span class="dlg-msg" id="restoreMsg"></span>
+    <form method="dialog"><button class="btn ghost">Cancel</button></form>
+    <button class="btn" id="restoreGo">Restore</button>
+  </div>
+</dialog>
+
+<script>
+(function () {
+  'use strict';
+
+  var HABITS = [
+    { id: 'steps',     name: '10,000 steps',      c: '--h1' },
+    { id: 'water',     name: '2L of water',       c: '--h2' },
+    { id: 'fibre',     name: '20g fibre',         c: '--h8' },
+    { id: 'sleep',     name: '7hrs sleep',        c: '--h3' },
+    { id: 'omega3',    name: 'Omega-3',           c: '--h4' },
+    { id: 'creatine',  name: 'Creatine',          c: '--h5' },
+    { id: 'magnesium', name: 'Magnesium',         c: '--h6' },
+    { id: 'workout',   name: 'Gym',               c: '--h7', goal: 3 }
+  ];
+  var DAILY = HABITS.filter(function (h) { return !h.goal; });
+  var GOAL = 3;
+  var TOTAL = DAILY.length * 7 + GOAL;
+  var DAY_SHORT = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+  var DAY_LONG = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  var KEY = 'weeklyTracker.v1';
+
+  var CHECK_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+  var FLAME_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c.8 3.6 5.5 5.8 5.5 11.2A5.5 5.5 0 0 1 6.5 13.4c0-2.3 1.1-4 2.4-5.1.1 1.8.9 3 2.1 3.6C11 8.6 10.4 5.3 12 2z"/></svg>';
+
+  var $ = function (id) { return document.getElementById(id); };
+
+  /* ---------- Storage ---------- */
+  var store = { v: 1, checks: {}, notes: {}, theme: null };
+  var canSave = true;
+
+  function load() {
+    try {
+      var raw = localStorage.getItem(KEY);
+      if (raw) {
+        var d = JSON.parse(raw);
+        store.checks = d.checks || {};
+        store.notes = d.notes || {};
+        store.theme = d.theme || null;
+      }
+      localStorage.setItem(KEY + '.probe', '1');
+      localStorage.removeItem(KEY + '.probe');
+    } catch (e) { canSave = false; }
+  }
+  function save() {
+    if (!canSave) return false;
+    try { localStorage.setItem(KEY, JSON.stringify(store)); return true; }
+    catch (e) { canSave = false; $('warn').classList.add('show'); return false; }
+  }
+
+  /* ---------- Dates ---------- */
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  function keyOf(d) { return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
+  function parseKey(k) { var p = k.split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); }
+  function startOfDay(d) { return new Date(d.getFullYear(), d.getMonth(), d.getDate()); }
+  function addDays(d, n) { return new Date(d.getFullYear(), d.getMonth(), d.getDate() + n); }
+  function today() { return startOfDay(new Date()); }
+  function mondayOf(d) { return addDays(startOfDay(d), -((d.getDay() + 6) % 7)); }
+  function isoWeek(d) {
+    var t = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()));
+    var day = t.getUTCDay() || 7;
+    t.setUTCDate(t.getUTCDate() + 4 - day);
+    var y0 = new Date(Date.UTC(t.getUTCFullYear(), 0, 1));
+    return Math.ceil(((t - y0) / 86400000 + 1) / 7);
+  }
+  function rangeTitle(mon) {
+    var sun = addDays(mon, 6);
+    if (mon.getMonth() === sun.getMonth())
+      return mon.getDate() + '–' + sun.getDate() + ' ' + MONTHS[sun.getMonth()] + ' ' + sun.getFullYear();
+    if (mon.getFullYear() === sun.getFullYear())
+      return mon.getDate() + ' ' + MONTHS[mon.getMonth()].slice(0, 3) + ' – ' + sun.getDate() + ' ' + MONTHS[sun.getMonth()].slice(0, 3) + ' ' + sun.getFullYear();
+    return mon.getDate() + ' ' + MONTHS[mon.getMonth()].slice(0, 3) + ' ' + mon.getFullYear() + ' – ' + sun.getDate() + ' ' + MONTHS[sun.getMonth()].slice(0, 3) + ' ' + sun.getFullYear();
+  }
+  function longDate(d) { return DAY_LONG[d.getDay()] + ', ' + d.getDate() + ' ' + MONTHS[d.getMonth()] + ' ' + d.getFullYear(); }
+
+  /* ---------- Habit logic ---------- */
+  function isChecked(k, id) { return !!(store.checks[k] && store.checks[k][id]); }
+  function setChecked(k, id, on) {
+    if (on) { (store.checks[k] = store.checks[k] || {})[id] = true; }
+    else if (store.checks[k]) {
+      delete store.checks[k][id];
+      if (!Object.keys(store.checks[k]).length) delete store.checks[k];
+    }
+  }
+  function dailyStreak(id) {
+    var d = today(), n = 0;
+    if (!isChecked(keyOf(d), id)) d = addDays(d, -1); // today not ticked yet, so count up to yesterday
+    while (isChecked(keyOf(d), id) && n < 5000) { n++; d = addDays(d, -1); }
+    return n;
+  }
+  function workoutsInWeek(mon) {
+    var c = 0;
+    for (var i = 0; i < 7; i++) if (isChecked(keyOf(addDays(mon, i)), 'workout')) c++;
+    return c;
+  }
+  function weekStreak() {
+    var m = mondayOf(today()), n = 0;
+    if (workoutsInWeek(m) < GOAL) m = addDays(m, -7); // this week still in progress
+    while (workoutsInWeek(m) >= GOAL && n < 1000) { n++; m = addDays(m, -7); }
+    return n;
+  }
+
+  /* ---------- Rendering ---------- */
+  var viewMon, lastTodayKey;
+
+  function buildAll() {
+    var t = today(), curMon = mondayOf(t);
+    var weeksAgo = Math.round((curMon - viewMon) / (7 * 86400000));
+    var rel = weeksAgo === 0 ? 'This week' : weeksAgo === 1 ? 'Last week' : weeksAgo + ' weeks ago';
+    $('eyebrow').textContent = 'Week ' + isoWeek(viewMon) + ' · ' + rel;
+    $('weekTitle').textContent = rangeTitle(viewMon);
+    $('todayLine').textContent = 'Today is ' + longDate(t);
+    $('nextWeek').disabled = weeksAgo <= 0;
+    $('thisWeek').hidden = weeksAgo === 0;
+    buildTable();
+    $('notes').value = store.notes[keyOf(viewMon)] || '';
+    $('saveState').textContent = '';
+    updateMeta();
+  }
+
+  function buildTable() {
+    var tKey = keyOf(today());
+    var days = [];
+    for (var i = 0; i < 7; i++) days.push(addDays(viewMon, i));
+
+    var h = '<colgroup><col class="col-label">' + days.map(function () { return '<col>'; }).join('') + '</colgroup>';
+    h += '<thead><tr><th class="label" scope="col"><span class="sr">Habit</span></th>';
+    days.forEach(function (d, i) {
+      h += '<th scope="col" class="day' + (keyOf(d) === tKey ? ' is-today' : '') + '">' + DAY_SHORT[i] + '<span class="num">' + d.getDate() + '</span></th>';
+    });
+    h += '</tr></thead><tbody>';
+
+    HABITS.forEach(function (hb) {
+      h += '<tr style="--c: var(' + hb.c + ')"><th scope="row" class="label" style="font-weight:inherit"><div class="label-inner">';
+      h += '<span class="hname"><span class="dot"></span>' + hb.name + '</span><span class="meta">';
+      if (hb.goal) h += '<span class="badge" id="badge-' + hb.id + '"></span>';
+      h += '<span class="streak" id="streak-' + hb.id + '"></span></span></div></th>';
+      days.forEach(function (d) {
+        var k = keyOf(d), future = k > tKey;
+        h += '<td' + (k === tKey ? ' class="is-today"' : '') + '><button class="cell" data-k="' + k + '" data-h="' + hb.id + '"' +
+          ' aria-pressed="' + isChecked(k, hb.id) + '"' + (future ? ' disabled' : '') +
+          ' aria-label="' + hb.name + ', ' + DAY_LONG[d.getDay()] + ' ' + d.getDate() + ' ' + MONTHS[d.getMonth()] + '">' + CHECK_SVG + '</button></td>';
+      });
+      h += '</tr>';
+    });
+
+    h += '</tbody><tfoot><tr><td class="label">Daily habits</td>';
+    days.forEach(function (d, i) {
+      h += '<td id="done-' + i + '"' + (keyOf(d) === tKey ? ' class="is-today"' : '') + '></td>';
+    });
+    h += '</tr></tfoot>';
+    $('grid').innerHTML = h;
+  }
+
+  function updateMeta() {
+    var tKey = keyOf(today());
+    var isCurrent = keyOf(viewMon) === keyOf(mondayOf(today()));
+
+    // Streaks (always measured up to today)
+    HABITS.forEach(function (hb) {
+      var el = $('streak-' + hb.id);
+      if (!el) return;
+      var n, unit;
+      if (hb.goal) { n = weekStreak(); unit = n === 1 ? 'week' : 'weeks'; }
+      else { n = dailyStreak(hb.id); unit = n === 1 ? 'day' : 'days'; }
+      el.innerHTML = FLAME_SVG + n + ' ' + unit;
+      el.className = 'streak' + (n === 0 ? ' zero' : '');
+      el.title = hb.goal ? 'Weeks in a row with 3 gym sessions' : 'Days in a row';
+    });
+
+    // Workout progress for the viewed week
+    var w = workoutsInWeek(viewMon);
+    var b = $('badge-workout');
+    b.textContent = Math.min(w, 99) + '/' + GOAL + (w >= GOAL ? ' ✓' : '');
+    b.className = 'badge' + (w >= GOAL ? ' met' : '');
+
+    // Daily totals + weekly percentage
+    var done = Math.min(w, GOAL), todayDone = 0;
+    for (var i = 0; i < 7; i++) {
+      var k = keyOf(addDays(viewMon, i)), n = 0;
+      DAILY.forEach(function (hb) { if (isChecked(k, hb.id)) n++; });
+      done += n;
+      if (k === tKey) todayDone = n;
+      var cell = $('done-' + i);
+      cell.textContent = k > tKey ? '–' : n + '/' + DAILY.length;
+      cell.classList.toggle('full', n === DAILY.length);
+    }
+    var pct = Math.round(done / TOTAL * 100);
+    $('pct').textContent = pct + '%';
+    $('statsText').textContent = isCurrent ? "of this week's habits done" : "of that week's habits done";
+    $('statsDetail').textContent = done + ' of ' + TOTAL + ' ticks' + (isCurrent ? ' · today ' + todayDone + '/' + DAILY.length + ' daily habits' : '');
+    $('barFill').style.width = pct + '%';
+  }
+
+  /* ---------- Theme ---------- */
+  var darkMQ = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+  function applyTheme(t) {
+    document.documentElement.setAttribute('data-theme', t);
+    $('themeColor').setAttribute('content', t === 'dark' ? '#121826' : '#F4F7FB');
+    $('themeBtn').setAttribute('aria-label', t === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
+  }
+  function currentTheme() { return store.theme || (darkMQ && darkMQ.matches ? 'dark' : 'light'); }
+
+  /* ---------- Events ---------- */
+  $('grid').addEventListener('click', function (e) {
+    var btn = e.target.closest('.cell');
+    if (!btn || btn.disabled) return;
+    var on = btn.getAttribute('aria-pressed') !== 'true';
+    setChecked(btn.dataset.k, btn.dataset.h, on);
+    btn.setAttribute('aria-pressed', String(on));
+    save();
+    updateMeta();
+  });
+
+  $('prevWeek').addEventListener('click', function () { viewMon = addDays(viewMon, -7); buildAll(); });
+  $('nextWeek').addEventListener('click', function () {
+    var next = addDays(viewMon, 7);
+    if (next <= mondayOf(today())) { viewMon = next; buildAll(); }
+  });
+  $('thisWeek').addEventListener('click', function () { viewMon = mondayOf(today()); buildAll(); });
+
+  $('themeBtn').addEventListener('click', function () {
+    store.theme = currentTheme() === 'dark' ? 'light' : 'dark';
+    applyTheme(store.theme);
+    save();
+  });
+  if (darkMQ && darkMQ.addEventListener) {
+    darkMQ.addEventListener('change', function () { if (!store.theme) applyTheme(currentTheme()); });
+  }
+
+  var saveTimer;
+  $('notes').addEventListener('input', function () {
+    var k = keyOf(viewMon), v = this.value;
+    if (v.trim()) store.notes[k] = v; else delete store.notes[k];
+    $('saveState').textContent = 'Saving…';
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(function () {
+      $('saveState').textContent = save() ? 'Saved' : 'Not saved';
+    }, 350);
+  });
+
+  // Backup and restore
+  $('backupBtn').addEventListener('click', function () {
+    $('backupText').value = JSON.stringify({ v: 1, checks: store.checks, notes: store.notes });
+    $('backupMsg').textContent = '';
+    $('backupDlg').showModal();
+  });
+  $('copyBtn').addEventListener('click', function () {
+    var ta = $('backupText');
+    function fallback() {
+      ta.focus(); ta.select(); ta.setSelectionRange(0, ta.value.length);
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) {}
+      $('backupMsg').textContent = ok ? 'Copied' : 'Select the text and copy it';
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(ta.value).then(function () { $('backupMsg').textContent = 'Copied'; }, fallback);
+    } else { fallback(); }
+  });
+  $('restoreBtn').addEventListener('click', function () {
+    $('restoreText').value = '';
+    $('restoreMsg').textContent = '';
+    $('restoreDlg').showModal();
+  });
+  $('restoreGo').addEventListener('click', function () {
+    var d;
+    try { d = JSON.parse($('restoreText').value.trim()); } catch (e) { d = null; }
+    if (!d || typeof d.checks !== 'object') { $('restoreMsg').textContent = "That doesn't look like a backup code"; return; }
+    if (!confirm('Replace all ticks and notes on this device with this backup?')) return;
+    store.checks = d.checks || {};
+    store.notes = d.notes || {};
+    save();
+    $('restoreDlg').close();
+    buildAll();
+  });
+
+  // Roll over at midnight, and when the app comes back from the background
+  function checkDayChange() {
+    var k = keyOf(today());
+    if (k === lastTodayKey) return;
+    var wasOnCurrent = keyOf(viewMon) === keyOf(mondayOf(parseKey(lastTodayKey)));
+    lastTodayKey = k;
+    if (wasOnCurrent) viewMon = mondayOf(today());
+    buildAll();
+  }
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) checkDayChange(); });
+  window.addEventListener('focus', checkDayChange);
+  window.addEventListener('pageshow', checkDayChange);
+  setInterval(checkDayChange, 60000);
+
+  /* ---------- Start ---------- */
+  load();
+  if (!canSave) $('warn').classList.add('show');
+  applyTheme(currentTheme());
+  viewMon = mondayOf(today());
+  lastTodayKey = keyOf(today());
+  buildAll();
+})();
+</script>
+</body>
+</html>
